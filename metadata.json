@@ -1,0 +1,6 @@
+{
+  "name": "मैपोखरी ज्वेलर (Maipokhari Jeweller)",
+  "description": "नेपाली सुनचाँदी क्यालकुलेटर — प्रतितोला भाउ, स्थानीय समायोजन (+ रु. ५०० / + रु. १५), जर्ती, ज्याला, नेपाली तौल रूपान्तरण र अफलाइन PWA सुविधा।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

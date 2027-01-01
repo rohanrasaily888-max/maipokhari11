@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ne">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>मैपोखरी ज्वेलर — सुनचाँदी क्यालकुलेटर</title>
+    <meta
+      name="description"
+      content="नेपाली सुनचाँदी क्यालकुलेटर — प्रतितोला भाउ, स्थानीय समायोजन, जर्ती, ज्याला, नेपाली तौल रूपान्तरण र अफलाइन PWA सुविधा।"
+    />
+    <meta property="og:title" content="मैपोखरी ज्वेलर — सुनचाँदी क्यालकुलेटर" />
+    <meta
+      property="og:description"
+      content="नेपाली सुनचाँदी क्यालकुलेटर — प्रतितोला भाउ, स्थानीय समायोजन, जर्ती, ज्याला, नेपाली तौल रूपान्तरण र अफलाइन PWA सुविधा।"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- PWA & Chrome Installability -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#1e1710" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="मैपोखरी" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./pwa-192x192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+    <!-- Fonts: Devanagari + Geometric Sans + Tabular Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased selection:bg-amber-200 selection:text-amber-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

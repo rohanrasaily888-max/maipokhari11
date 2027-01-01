@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-header-dark: #1e1710;
+  --color-gold-border: #d4a017;
+  --color-gold-accent: #d97706;
+  --color-gold-deep: #1c1406;
+  --color-gold-rich: #3d2b0b;
+  --color-silver-accent: #1e293b;
+  --color-silver-deep: #0f172a;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #f6f3ed;
+    color: #1c1917;
+    overflow-x: hidden;
+  }
+
+  /* Hide number input spinners for cleaner mobile entry */
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+.rate-card-gold {
+  background: linear-gradient(140deg, #3d2b0b 0%, #2a1d08 55%, #1c1406 100%);
+}
+
+.rate-card-silver {
+  background: linear-gradient(140deg, #1e293b 0%, #151f30 55%, #0f172a 100%);
+}
+
+.pb-safe {
+  padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes subtleSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-result-in {
+  animation: subtleSlideUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-result-in {
+    animation: none;
+  }
+}
